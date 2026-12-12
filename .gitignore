@@ -1,0 +1,14 @@
+
+# Ignore Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+
+# Ignore environment files
+.env
